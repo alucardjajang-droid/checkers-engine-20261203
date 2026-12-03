@@ -1,7 +1,8 @@
 # Checkers Engine — 4 KB Python
 
-[![checkers](https://img.shields.io/badge/checkers-engine-blue)](https://github.com/alucardjajang-droid/checkers-engine-20261203)
-[![python](https://img.shields.io/badge/python-3.13-blue)](https://www.python.org/)
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/alucardjajang-droid/checkers-engine-20261203/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/alucardjajang-droid/checkers-engine-20261203/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
 A strong English draughts (checkers) engine in 4 KB of Python. Alpha-beta
 search with iterative deepening, quiescence through captures, transposition
